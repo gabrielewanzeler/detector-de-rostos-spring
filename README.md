@@ -28,8 +28,8 @@ Sistema de detecção de rostos em imagens, desenvolvido com Java/Spring no back
 ## Estrutura do projeto
 
 ```
-face-detect/
-├── frontend/               # React
+detector-de-rostos-spring/
+├── frontend/               # front feito em React
 └── object-detection-api/   # Spring Boot
 ```
 
