@@ -1,4 +1,4 @@
-# FaceDetect
+# Detecção de rostos
 
 Sistema de detecção de rostos em imagens, desenvolvido com Java/Spring no backend e React no frontend. O processamento é feito com OpenCV usando o algoritmo Haar Cascade.
 
